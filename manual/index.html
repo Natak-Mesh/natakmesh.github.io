@@ -8,8 +8,7 @@ nav: manual
   Restyled in Session 4b. The TEXT is unchanged from the old manual on purpose:
   a content rewrite against V3 OS is a separate task. Known outdated parts
   (flagged to Nathan): "Nucleus OS" (lines with the OS name),
-  web UI at :5000, ~/Nucleus_os repo, default
-  Tailscale tailnet. Older-hardware photos are allowed in the manual.
+  default Tailscale tailnet. Older-hardware photos are allowed in the manual.
 {%- endcomment %}
 <section class="hero">
   <div class="wrap">
@@ -85,7 +84,7 @@ nav: manual
     <div class="sec-body">
       <h2 id="os">Nucleus OS</h2>
       <p class="muted">After the Nucleus has booted it will begin advertising a WiFi access point labelled as <code>00xx-nucleus-ap</code>, where <code>xx</code> is your node's serial number. The default password is <code>52235223</code>. This should be changed via the configuration page as soon as possible.</p>
-      <p class="muted">Once connected to that access point, take the web browser to <code>10.20.xx.1:5000</code> where <code>xx</code> is the serial number of your node. This will open the Nucleus OS UI. Alternatively, the node can be reached by hostname at <code>00xx-nucleus.local</code>, where <code>xx</code> is the same serial number.</p>
+      <p class="muted">Once connected to that access point, take the web browser to <code>http://10.20.xx.1</code> where <code>xx</code> is the serial number of your node, without leading zeros (node 0009 is <code>http://10.20.9.1</code>). This will open the Nucleus OS UI. Alternatively, the node can be reached by hostname at <code>00xx-nucleus.local</code>, where <code>xx</code> is the same serial number.</p>
       <h3>Front Page</h3>
       <p class="muted">The front page displays a menu of the available functions on the Nucleus, with navigation buttons along the bottom of the screen (Fig. 6).</p>
       <figure class="phone">
@@ -220,8 +219,8 @@ nav: manual
       <p class="muted">SSH is enabled on the Nucleus. To access the node directly, plug it into your router or switch via the ethernet port — it will accept an IP address from your DHCP server. Avahi is running on the node, so it should be discoverable on your local network at:</p>
       <pre><code>ssh natak@00xx-nucleus.local</code></pre>
       <p class="muted">Where <code>xx</code> is the node's serial number printed on the case. The default password is <code>52235223</code>.</p>
-      <h3>Nucleus OS Repository</h3>
-      <p class="muted">A local copy of the git repository used to deploy the Nucleus software is located at <code>~/Nucleus_os</code>. The Nucleus live file system is configured per that repo. To pull the latest updates, run <code>git pull</code> from within the repo directory. Changes will then be available to deploy.</p>
+      <h3>Software Updates</h3>
+      <p class="muted">Software updates are installed from the web UI. Connect the node to the internet, for example through the Ethernet port, then open System Update from the main menu. The page shows the installed version and whether a newer one is available. Select Update now to download and install it. The web UI may disconnect briefly while services restart. Settings are kept. A reboot is recommended after the update.</p>
     </div>
   </div>
 </section>

@@ -2,9 +2,8 @@
 # Changes to this file need a restart of `docker compose up` to take effect.
 title: Natak Mesh
 description: >-
-  Portable mesh network nodes. WiFi mesh, LoRa and Reticulum in one
-  battery-powered unit, built for ATAK teams and for people who want to own
-  their own network.
+  Dual-band MANET and ATAK infrastructure. Portable mesh radios and TAK
+  servers.
 url: "https://www.natakmesh.com"
 baseurl: ""
 lang: en_US

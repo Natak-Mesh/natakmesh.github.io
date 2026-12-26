@@ -47,13 +47,12 @@ Create `my-page.html` (or `my-page.md`):
 
 ```html
 ---
+layout: page
 title: "Page Title"
 description: "One sentence for search results and link previews."
-nav: products        # optional: which menu item to highlight
+nav: nucleus         # optional: which menu item to highlight
 ---
-    <main>
-        ...
-    </main>
+...
 ```
 
 If you move or rename a page, add `redirect_from: [/old-path.html]` to its front matter.

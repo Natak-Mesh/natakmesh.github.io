@@ -1,11 +1,12 @@
 ---
 layout: page
 title: Natak Mesh
-description: "Natak Mesh develops grid-independent communication systems built from commercial off-the-shelf hardware and open-source software."
+description: "Dual-band MANET radios and TAK servers. Nucleus combines a 2.4 GHz WiFi mesh and 915 MHz LoRa for voice, messaging, ATAK and Reticulum."
 nav: home
 ---
 {%- comment -%}
-  Company page, not a Nucleus page. Hardware detail lives on /nucleus/. Don't repeat specs here.
+  The hero covers both products: Nucleus (pictured) and the ION TAK Server. ATAK is one use, not the only one.
+  Hardware detail lives on /nucleus/ and /tak-server/. Don't repeat full specs here.
   Themes: COTS hardware, no proprietary parts, open source, user-modifiable Linux, rapid iteration,
   grid-independent RF links, private operation over existing networks, Reticulum network expansion.
   Style: modelled on the Reticulum manual. Third person, definitional, technical, no colloquial language.
@@ -13,12 +14,13 @@ nav: home
 <section class="hero">
   <div class="wrap">
     <div>
-      <p class="eyebrow"><b>Mesh networking</b> &nbsp;/&nbsp; Open hardware</p>
-      <h1>Own your network</h1>
-      <p class="lede">Natak Mesh develops grid-independent communication systems built from commercial off-the-shelf hardware and open-source software. The current platform, Nucleus, is a Linux-based mesh networking node that operates without external infrastructure.</p>
+      <h1>Dual-band MANET radio</h1>
+      <p class="lede">2.4&nbsp;GHz WiFi mesh and 915&nbsp;MHz LoRa mesh in a single device.</p>
+      <p>Off-the-shelf hardware. Open-source software.</p>
       <div class="actions">
         <a class="btn btn-buy" href="{{ site.shop_url }}" rel="noopener">Buy Nucleus</a>
         <a href="{{ '/nucleus/' | relative_url }}">Nucleus details</a>
+        <a href="{{ '/tak-server/' | relative_url }}">ION TAK Server</a>
       </div>
     </div>
     <figure>
@@ -33,7 +35,6 @@ nav: home
     <p class="sec-label"><span>01</span>Design Principles</p>
     <div class="sec-body">
       <h2 id="principles">Design Principles</h2>
-      <p class="muted">Nucleus contains no proprietary hardware or software, and does not depend on any vendor-operated service.</p>
       <ul class="muted">
         <li><b>Commercial off-the-shelf hardware</b>
           <ul>
@@ -76,10 +77,7 @@ nav: home
     <p class="sec-label"><span>03</span>Private Operation</p>
     <div class="sec-body">
       <h2 id="private">Private Operation over Existing Networks</h2>
-      <p class="muted">Where an internet connection is available, it can serve as a carrier without exposing the network. Tailscale provides an encrypted overlay network between nodes and operator devices. Reticulum links separate networks over any IP connection, with end-to-end encryption.</p>
-      <div class="actions">
-        <a class="btn btn-line" href="{{ '/field/#sites' | relative_url }}">Links between sites</a>
-      </div>
+      <p class="muted">Nucleus comes with Tailscale and Reticulum pre-installed. Both offer private connectivity over existing IP connections, while Reticulum also offers flexibility to use other user-maintained communication infrastructure.</p>
     </div>
   </div>
 </section>
@@ -89,7 +87,7 @@ nav: home
     <p class="sec-label"><span>04</span>Network Expansion</p>
     <div class="sec-body">
       <h2 id="expansion">Network Expansion</h2>
-      <p class="muted">Every Nucleus runs a Reticulum transport instance. Reticulum operates over any combination of physical media, so a single node can be the starting point of a complete private network spanning WiFi, LoRa, Ethernet, fiber and internet links. Reticulum routes traffic across these links automatically.</p>
+      <p class="muted">Each Nucleus node expands the 2.4&nbsp;GHz and LoRa mesh networks. The onboard Reticulum instance routes traffic automatically across WiFi, Ethernet, fiber and internet links, and LoRa with the optional RNode module. Reticulum can also use external VHF and HF radios.</p>
     </div>
   </div>
 </section>
