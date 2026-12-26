@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Nucleus mesh radio
+title: Nucleus MANET radio
 description: "Nucleus is a portable mesh networking node for ATAK, voice and messaging. It operates without cellular service, internet access or other infrastructure."
 nav: nucleus
 redirect_from:
@@ -19,9 +19,9 @@ redirect_from:
   <div class="wrap">
     <div>
       <p class="eyebrow"><b>Nucleus</b> &nbsp;/&nbsp; Version 3</p>
-      <h1>Nucleus mesh radio</h1>
-      <p class="lede">Nucleus is a portable mesh networking node. It carries ATAK, voice and messaging over a 2.4&nbsp;GHz WiFi mesh, and position reports and text messages over a long-range LoRa radio.</p>
-      <p>Nodes form a mesh automatically when powered on. The network requires no base station, internet connection or cloud account. Phones connect to the access point on any node and reach every device on the mesh.</p>
+      <h1>Nucleus MANET radio</h1>
+      <p class="lede">Dynamic routing, multi-hop and self-healing mesh networking over both WiFi and LoRa.</p>
+      <p>Nodes form a mesh automatically when powered on. The network requires no base station, internet connection or cloud account. EUDs connect via the onboard WiFi access point or Ethernet port.</p>
       <div class="actions">
         <a class="btn btn-buy" href="{{ site.shop_url }}" rel="noopener">Buy Nucleus</a>
         <a href="#specs">Full specifications</a>
@@ -53,13 +53,13 @@ redirect_from:
         </div>
         <div>
           <h3>LoRa</h3>
-          <p class="muted">A 1&nbsp;W LoRa radio running Meshtastic. It carries position reports and text messages over long distances, so devices beyond WiFi range remain on the network. It is compatible with standard Meshtastic devices.</p>
+          <p class="muted">A 1&nbsp;W LoRa radio running Meshtastic. It carries position reports and text messages over long distances, so devices beyond WiFi range remain on the network. Runs standard Meshtastic firmware and works with any properly configured Meshtastic radio.</p>
         </div>
       </div>
       <div class="fig-row">
         <figure>
           <img src="{{ '/assets/img/hardware/nucleus-v3-pouch.jpg' | relative_url }}" alt="Black Nucleus in an olive MOLLE pouch with the antennas above the flap" width="722" height="959" loading="lazy" decoding="async">
-          <figcaption><b>FIG. 02</b></figcaption>
+          <figcaption><b>FIG. 02</b>Nucleus in MOLLE-compatible pouch.</figcaption>
         </figure>
         <figure>
           <img src="{{ '/assets/img/hardware/nucleus-v3-with-battery.jpg' | relative_url }}" alt="Black Nucleus next to a USB power bank, connected by its M12 power cable" width="722" height="959" loading="lazy" decoding="async">
@@ -89,10 +89,10 @@ redirect_from:
           <thead><tr><th scope="col">Service</th><th scope="col">Function</th><th scope="col">Default</th></tr></thead>
           <tbody>
             <tr><th scope="row">WiFi mesh</th><td>Carries ATAK and all other IP traffic between nodes.</td><td><span class="status on">On</span></td></tr>
-            <tr><th scope="row">Meshtastic</th><td>Runs the LoRa radio. Carries ATAK position reports and chat over LoRa.</td><td><span class="status on">On</span></td></tr>
-            <tr><th scope="row">Text messaging</th><td>A single inbox. Messages are sent over both WiFi and LoRa.</td><td><span class="status on">On</span></td></tr>
+            <tr><th scope="row">Meshtastic</th><td>Full Meshtastic interface in the web UI. Sends and receives ATAK data through the ATAK bridge, or is used like any other Meshtastic radio.</td><td><span class="status on">On</span></td></tr>
             <tr><th scope="row">Push-to-talk voice</th><td>Voice over the WiFi mesh, from a phone browser or a hardware PTT.</td><td><span class="status on">On</span></td></tr>
-            <tr><th scope="row">Reticulum</th><td>Encrypted messaging and networking over the WiFi mesh and Ethernet. Extends over LoRa with an optional USB-C RNode module.</td><td><span class="status on">On</span></td></tr>
+            <tr><th scope="row">Reticulum</th><td>Encrypted messaging and networking, with its own page in the web UI. Uses the WiFi mesh by default, with an optional RNode interface. Can be configured for other interfaces connected to the Nucleus, such as a VHF radio.</td><td><span class="status on">On</span></td></tr>
+            <tr><th scope="row">modem73</th><td>Software modem for VHF and HF radios. Used by Reticulum, and available for direct use.</td><td><span class="status opt">Requires external radio</span></td></tr>
             <tr><th scope="row">Internet gateway</th><td>Shares an internet connection with every device on the mesh.</td><td><span class="status on">On</span></td></tr>
             <tr><th scope="row">Firewall</th><td>Blocks unused services.</td><td><span class="status on">On</span></td></tr>
             <tr><th scope="row">Tailscale</th><td>Remote access to the node over the internet.</td><td><span class="status on">On</span></td></tr>
@@ -124,7 +124,7 @@ redirect_from:
               <tbody>
                 <tr><th scope="row">Antennas</th><td>Two RP-SMA connectors, WiFi and LoRa.</td></tr>
                 <tr><th scope="row">Ethernet</th><td>Internet connection or wired devices.</td></tr>
-                <tr><th scope="row">USB-C</th><td>Expansion modules: Reticulum RNode, HaLow radio, hardware PTT.</td></tr>
+                <tr><th scope="row">USB-C</th><td>Expansion modules: Reticulum RNode, HaLow radio, hardware PTT, external sound card for modem73.</td></tr>
                 <tr><th scope="row">Power</th><td>5&nbsp;V, M12 connector.</td></tr>
               </tbody>
             </table>
@@ -198,7 +198,7 @@ redirect_from:
           <thead><tr><th scope="col">Conditions</th><th scope="col">Measured</th></tr></thead>
           <tbody>
             <tr><th scope="row">Line of sight, 50 m elevation difference</th><td class="v">5 km</td></tr>
-            <tr><th scope="row">Ground level</th><td class="v">1 km</td></tr>
+            <tr><th scope="row">Ground level</th><td class="v">~1 km</td></tr>
             <tr><th scope="row">Obstructed by buildings or dense foliage</th><td class="v">100 m</td></tr>
           </tbody>
         </table>
@@ -214,7 +214,7 @@ redirect_from:
       </div>
       <div class="note">
         <span class="note-label">Test conditions</span>
-        LoRa figures were measured with 159&nbsp;mW radios. Version 3 uses a 1,000&nbsp;mW LoRa radio. In a 2026-11-07 test at 1,000&nbsp;mW on the Meshtastic Short/Fast setting, in forest with no line of sight, LoRa worked cleanly to about 500&nbsp;m.
+        The 2026-11-07 test was the first with the 1&nbsp;W LoRa radio. All previous tests used the older 159&nbsp;mW LoRa radio. The WiFi radio has been the same in every version.
       </div>
     </div>
   </div>
