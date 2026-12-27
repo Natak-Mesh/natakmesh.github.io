@@ -1,0 +1,172 @@
+---
+layout: page
+title: Features
+description: "The functions of Nucleus: ATAK over a 2.4 GHz WiFi mesh with LoRa fallback, an optional HaLow mesh, push-to-talk voice, Meshtastic-compatible messaging, private Reticulum networks, Tailscale, on-node TAK servers and internet sharing."
+nav: features
+redirect_from:
+  - /field/
+  - /use-cases/
+  - /use-cases.html
+  - /use-cases/secure-comms.html
+  - /private-network/
+  - /use-cases/atak.html
+  - /use-cases/mesh-comms.html
+---
+{%- comment -%}
+  Feature reference for a marketing site. One short section per function:
+  what it does, why it matters, and a plain limit where one applies.
+  No port numbers, multicast addresses, timers, config steps or UI page names:
+  those belong in the manual and the V3 OS docs.
+  Style: the voice of the Reticulum manual (third person, definitional, no
+  colloquial language), at product-page depth.
+  Facts: V3 OS 0.16.0 only. No Jami, no BLE mode, no Bifrost PTT, no AES-256
+  claim. ION TAK Server is not mentioned (D10). Section ids: atak, lora, halow, voice, text, reticulum, tailscale, server, internet.
+{%- endcomment %}
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow"><b>Features</b> &nbsp;/&nbsp; Nucleus</p>
+      <h1>Features</h1>
+      <p class="lede">A network of Nucleus nodes provides situational awareness, voice, messaging and private communication without cellular service, internet access or fixed infrastructure.</p>
+      <dl class="readout">
+        <div><dt>2.4 GHz WiFi mesh</dt><dd>~30 Mbps</dd></div>
+        <div><dt>LoRa fallback</dt><dd>Position and chat</dd></div>
+        <div><dt>Voice</dt><dd>Push-to-talk</dd></div>
+        <div><dt>Client setup</dt><dd>None</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="atak">
+  <div class="wrap">
+    <p class="sec-label"><span>01</span>ATAK</p>
+    <div class="sec-body">
+      <h2 id="atak">Dual-band ATAK connectivity</h2>
+      <div class="split">
+        <figure>
+          <img src="{{ '/assets/img/tests/midlo-atak-3.jpg' | relative_url }}" alt="ATAK map of an apartment complex with range rings and the markers recorded during a WiFi and LoRa range test" width="1100" height="495" loading="lazy" decoding="async">
+          <figcaption><b>FIG. 01</b>ATAK during the May 2026 range test. Details in <a href="{{ '/field-tests/#congested' | relative_url }}">field tests</a>.</figcaption>
+        </figure>
+        <div>
+          <p class="muted" id="lora">ATAK operates natively over the IP connection provided by the WiFi mesh. Onboard software seamlessly sends/receives basic CoT messages on the LoRa mesh network simultaneously. When WiFi is available, position updates, chats, pictures, etc. operate at high speed, and the LoRa connection ensures basic CoT connectivity even when out of WiFi range.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="voice">
+  <div class="wrap">
+    <p class="sec-label"><span>02</span>Voice</p>
+    <div class="sec-body">
+      <h2 id="voice">Push-to-talk</h2>
+      <div class="split">
+        <figure class="phone">
+          <img src="{{ '/assets/img/screenshots/ptt-app.jpg' | relative_url }}" alt="The push-to-talk page of the node in a mobile browser: transport and channel selectors, a large TALK button and a list of active transmissions" width="400" height="897" loading="lazy" decoding="async">
+          <figcaption><b>FIG. 02</b>Push-to-talk in a mobile browser.</figcaption>
+        </figure>
+        <div>
+          <p class="muted">Push-to-talk voice is provided by the node itself. Any phone or laptop on the access point can participate from a web browser, with no application installed. Traffic is organised into named channels.</p>
+          <p class="muted">A hardware PTT can be connected to the node through an OpenVLM adapter. Browser users and hardware PTT users on the same channel hear each other.</p>
+          <p class="muted">An optional feature transcribes short voice messages and sends them over LoRa, where the receiving node plays them back as synthesised speech.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="text">
+  <div class="wrap">
+    <p class="sec-label"><span>03</span>Meshtastic</p>
+    <div class="sec-body">
+      <h2 id="text">Meshtastic</h2>
+      <p class="muted">The Nucleus offers a standalone Meshtastic page in the UI, allowing the radio to act as a normal Meshtastic client. This allows configuration of the radio along with messaging functionality that will interoperate with any other Meshtastic radio on the same channel.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="reticulum">
+  <div class="wrap">
+    <p class="sec-label"><span>04</span>Reticulum</p>
+    <div class="sec-body">
+      <h2 id="reticulum">Reticulum</h2>
+      <p class="muted">Every Nucleus runs a full Reticulum instance, with messaging in the web UI. It defaults to the WiFi and Ethernet IP connection, with provisions for a USB-connected LoRa RNode or VHF radio. It can be configured like any other Reticulum instance.</p>
+      <p class="muted">Messages are end-to-end encrypted with forward secrecy, and there are no accounts or phone numbers. It also works with Sideband, Columba, MeshChat and NomadNet.</p>
+    </div>
+  </div>
+</section>
+
+
+<section class="sec" aria-labelledby="tailscale">
+  <div class="wrap">
+    <p class="sec-label"><span>05</span>Tailscale</p>
+    <div class="sec-body">
+      <h2 id="tailscale">Tailscale</h2>
+      <p class="muted">Tailscale is a private VPN that is on by default, controlled by the user, and usable when the Nucleus has an IP connection back to the internet.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="server">
+  <div class="wrap">
+    <p class="sec-label"><span>06</span>TAK server and video</p>
+    <div class="sec-body">
+      <h2 id="server">TAK server on the edge</h2>
+      <div class="split">
+        <figure>
+          <img src="{{ '/assets/img/screenshots/atak-rtsp-video.jpg' | relative_url }}" alt="ATAK video list showing an RTSP test stream from a node, next to the map" width="1600" height="758" loading="lazy" decoding="async">
+          <figcaption><b>FIG. 03</b>A video stream served by a node, shown in ATAK.</figcaption>
+        </figure>
+        <div>
+          <p class="muted">The Nucleus can run an on-node TAK server, allowing the server to operate on the edge without requiring a backhaul connection. This allows easier group management, data package sharing, easy video streaming, etc. The server requires beefier hardware, so it cannot be run on basic units.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="internet">
+  <div class="wrap">
+    <p class="sec-label"><span>07</span>Internet</p>
+    <div class="sec-body">
+      <h2 id="internet">Internet sharing</h2>
+      <p class="muted">When one node is connected to a router, mobile hotspot or Starlink terminal, it shares that connection with every node and every device on the mesh. No configuration is required on the other nodes. Internet access is optional, and every other function on this page operates without it.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="halow">
+  <div class="wrap">
+    <p class="sec-label"><span>08</span>HaLow</p>
+    <div class="sec-body">
+      <h2 id="halow">HaLow mesh</h2>
+      <p class="muted">An optional WiFi HaLow module, connected to the USB-C port, adds an IP mesh in the 900&nbsp;MHz band. It serves as an additional link alongside the 2.4&nbsp;GHz WiFi mesh, or in place of it where that band is unsuitable. Like the 2.4&nbsp;GHz mesh, it is encrypted with WPA3.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="watch">
+  <div class="wrap">
+    <p class="sec-label"><span>09</span>Watch</p>
+    <div class="sec-body">
+      <h2 id="watch">Version 3 demonstration</h2>
+      <figure class="narrow">
+        <a class="yt" href="https://www.youtube.com/watch?v=gnjL0Lkp4RQ" data-yt="gnjL0Lkp4RQ" data-title="Nucleus v3 release, VoIP integrations, 1W Meshtastic radio">
+          <img src="{{ '/assets/img/video/gnjL0Lkp4RQ.jpg' | relative_url }}" alt="Video thumbnail: Nucleus v3 release" width="480" height="270" loading="lazy" decoding="async">
+          <span class="yt-play">Play 4:15</span>
+        </a>
+        <figcaption><b>2026-08-24</b>Nucleus v3 release, voice integrations and the 1&nbsp;W Meshtastic radio. The video is loaded from YouTube only when played.</figcaption>
+      </figure>
+      <div class="buy">
+        <h2>Ordering</h2>
+        <p class="muted">A mesh network requires at least two nodes. Measured link ranges are documented in <a href="{{ '/field-tests/' | relative_url }}">field tests</a>, and configuration is described in the <a href="{{ '/manual/' | relative_url }}">manual</a>.</p>
+        <div class="actions">
+          <a class="btn btn-buy" href="{{ site.shop_url }}" rel="noopener">Buy Nucleus</a>
+          <a href="mailto:{{ site.email }}">Contact</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+

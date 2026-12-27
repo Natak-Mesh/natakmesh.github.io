@@ -11,9 +11,9 @@ main:
   - id: tak-server
     title: ION TAK Server
     url: /tak-server/
-  - id: field
-    title: Field operations
-    url: /field/
+  - id: features
+    title: Features
+    url: /features/
   - id: field-tests
     title: Field Tests
     url: /field-tests/
@@ -36,12 +36,9 @@ primary:
   - id: tak-server
     title: ION TAK Server
     url: /tak-server/
-  - id: field
-    title: Field operations
-    url: /field/
-  - id: use-cases
-    title: Use cases
-    url: /use-cases/
+  - id: features
+    title: Features
+    url: /features/
   - id: field-tests
     title: Field tests
     url: /field-tests/
@@ -57,10 +54,8 @@ footer:
     url: /nucleus/
   - title: ION TAK Server
     url: /tak-server/
-  - title: Field operations
-    url: /field/
-  - title: Use cases
-    url: /use-cases/
+  - title: Features
+    url: /features/
   - title: Threat model
     url: /threat-model/
   - title: Field tests

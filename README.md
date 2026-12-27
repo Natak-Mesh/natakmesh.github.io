@@ -25,7 +25,7 @@ docker compose run --rm site sh -c "bundle exec jekyll build && bundle exec html
 
 | Path | What |
 |------|------|
-| `*.html`, `use-cases/` | Pages. Each starts with front matter (`title`, `description`, `nav`) and contains only its `<main>` content. |
+| `*.html` | Pages. Each starts with front matter (`title`, `description`, `nav`) and contains only its `<main>` content. |
 | `_layouts/page.html` | **New design** page shell (`layout: page`): `site.css`, `site.js`, `site-header.html`, `site-footer.html`. Set `noindex: true` to keep a page out of search. |
 | `_layouts/default.html` | Old page shell, used until each page is rebuilt (Session 4) |
 | `_includes/` | Headers, footers, icons, analytics |
