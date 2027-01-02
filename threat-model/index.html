@@ -28,7 +28,7 @@ nav: threat-model
         <table>
           <thead><tr><th scope="col">Threat</th><th scope="col">How</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Reading traffic on the WiFi meshes</th><td>Both the 2.4&nbsp;GHz and HaLow meshes are encrypted with WPA3 on every link between nodes.</td></tr>
+            <tr><th scope="row">Reading traffic on the WiFi mesh</th><td>The 2.4&nbsp;GHz mesh is encrypted with WPA3 on every link between nodes.</td></tr>
             <tr><th scope="row">Reading Reticulum messages</th><td>End-to-end encryption with forward secrecy. Nodes in between carry ciphertext. See <a href="{{ '/features/#reticulum' | relative_url }}">features</a>.</td></tr>
             <tr><th scope="row">Depending on carriers or cloud services</th><td>Local communication runs on your own nodes, with no internet connection and no accounts.</td></tr>
           </tbody>

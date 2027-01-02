@@ -21,7 +21,7 @@ redirect_from:
       <p class="eyebrow"><b>Nucleus</b> &nbsp;/&nbsp; Version 3</p>
       <h1>Nucleus MANET radio</h1>
       <p class="lede">Dynamic routing, multi-hop and self-healing mesh networking over both WiFi and LoRa.</p>
-      <p>Nodes form a mesh automatically when powered on. The network requires no base station, internet connection or cloud account. EUDs connect via the onboard WiFi access point or Ethernet port.</p>
+      <p>Nucleus pairs a long-range LoRa radio with a high-speed WiFi radio. It has the same resilience as the ubiquitous Meshtastic units, along with a true IP connection over WiFi.</p>
       <div class="actions">
         <a class="btn btn-buy" href="{{ site.shop_url }}" rel="noopener">Buy Nucleus</a>
         <a href="#specs">Full specifications</a>
@@ -46,6 +46,7 @@ redirect_from:
     <p class="sec-label"><span>01</span>Overview</p>
     <div class="sec-body">
       <h2 id="what">Radio Networks</h2>
+      <p class="muted">No base station, internet connection or cloud account is required.</p>
       <div class="cols-2">
         <div>
           <h3>WiFi Mesh</h3>
@@ -96,7 +97,6 @@ redirect_from:
             <tr><th scope="row">Internet gateway</th><td>Shares an internet connection with every device on the mesh.</td><td><span class="status on">On</span></td></tr>
             <tr><th scope="row">Firewall</th><td>Blocks unused services.</td><td><span class="status on">On</span></td></tr>
             <tr><th scope="row">Tailscale</th><td>Private VPN controlled by the user.</td><td><span class="status on">On</span></td></tr>
-            <tr><th scope="row">HaLow mesh</th><td>WiFi mesh in the 915&nbsp;MHz band through an optional USB-C HaLow module.</td><td><span class="status opt">Requires HaLow module</span></td></tr>
             <tr><th scope="row">TAK server</th><td>TAK Server or OpenTAKServer running on the node. Installed separately.</td><td><span class="status opt">Off</span></td></tr>
           </tbody>
         </table>
@@ -124,7 +124,7 @@ redirect_from:
               <tbody>
                 <tr><th scope="row">Antennas</th><td>Two RP-SMA connectors, WiFi and LoRa.</td></tr>
                 <tr><th scope="row">Ethernet</th><td>Internet connection or wired devices.</td></tr>
-                <tr><th scope="row">USB-C</th><td>Expansion modules: Reticulum RNode, HaLow radio, hardware PTT, external sound card for modem73.</td></tr>
+                <tr><th scope="row">USB-C</th><td>Expansion modules: Reticulum RNode, hardware PTT, external sound card for modem73.</td></tr>
                 <tr><th scope="row">Power</th><td>5&nbsp;V, M12 connector.</td></tr>
               </tbody>
             </table>
